@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Ju Varela Flores | Floricultura em Presidente Prudente</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400;1,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--pet:#0f3a3c;--pet2:#0a2a2c;--chu:#36383b;--mad:#9a5b2e;--lil:#b79ad0;--vin:#7d1f33;--cre:#f4efe6;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 "Hanken Grotesk",sans-serif;color:var(--chu);background:var(--cre);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Spectral,serif;font-weight:400;line-height:1.05}
+section,footer{padding:72px var(--pad)}
+.wrap{max-width:1120px;margin:0 auto}
+.eb{font:700 12px/1 "Hanken Grotesk";letter-spacing:.18em;text-transform:uppercase;color:var(--mad);margin-bottom:18px;display:block}
+.dark .eb{color:var(--lil)}
+.dark{background:var(--pet);color:#e9efe9}
+h2{font-size:clamp(34px,6vw,56px);margin-bottom:28px}
+/* topo */
+.topo{display:grid;grid-template-columns:minmax(0,1fr);padding:0;background:var(--pet2);color:#fff}
+.topo .foto{aspect-ratio:4/4.4;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .t{padding:40px var(--pad) 56px;background:var(--pet)}
+.mono{display:flex;align-items:center;gap:12px;margin-bottom:26px;font:italic 500 22px Spectral;color:var(--lil)}
+.mono b{width:46px;height:46px;border:1px solid var(--lil);border-radius:50%;display:grid;place-items:center;font:600 22px Spectral;font-style:normal}
+h1{font-size:clamp(44px,12vw,92px);margin-bottom:20px}h1 em{color:var(--lil)}
+.topo p{max-width:34em;opacity:.9;margin-bottom:28px}
+.btn{display:inline-block;padding:16px 26px;background:var(--vin);color:#fff;text-decoration:none;font-weight:700;border-radius:3px;letter-spacing:.02em}
+.btn.l{background:transparent;border:1px solid #fff6;margin-left:8px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;font-size:14px;opacity:.85}.chips span{border-top:1px solid #fff4;padding-top:8px}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;min-height:min(900px,100vh)}.topo .foto{aspect-ratio:auto;order:2}.topo .t{display:flex;flex-direction:column;justify-content:center;padding:60px 6vw}}
+/* frase */
+.frase{background:var(--pet2);color:#e9efe9;text-align:center;padding:84px var(--pad)}
+.frase p{font:italic 400 clamp(26px,5vw,44px)/1.25 Spectral;max-width:22em;margin:0 auto}
+.frase small{display:block;margin-top:24px;color:var(--lil);letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+/* vitrine */
+.item{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-bottom:56px;align-items:center}
+.item .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.item .n{font:italic 400 40px Spectral;color:var(--vin);display:block;margin-bottom:6px}
+.item h3{font-size:clamp(32px,5vw,46px);margin-bottom:10px}.item p{margin-bottom:20px;max-width:28em}
+.ped{display:inline-block;padding:14px 22px;border:1.5px solid var(--vin);color:var(--vin);text-decoration:none;font-weight:700;border-radius:3px}
+.ped:hover{background:var(--vin);color:#fff}
+@media(min-width:800px){.item{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px}.item.rev .pic{order:2}.item .pic img{aspect-ratio:1/1.1}}
+/* ateliê */
+.at{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.at .mesa img{width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.at .pl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:end}
+.at .pl img{aspect-ratio:1/1.8;object-fit:cover;width:100%}
+.passos{margin-top:48px;display:grid;gap:0;grid-template-columns:minmax(0,1fr)}
+.passo{border-top:1px solid #fff3;padding:24px 0;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px}
+.passo b{font:italic 400 38px Spectral;color:var(--lil)}.passo h3{font-size:26px;margin-bottom:6px}
+@media(min-width:900px){.at{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:56px;align-items:center}.passos{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.passo{grid-template-columns:minmax(0,1fr)}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g img{width:100%;aspect-ratio:1/1.2;object-fit:cover}.g:nth-child(1),.g:nth-child(4){grid-column:span 2}.g:nth-child(1) img,.g:nth-child(4) img{aspect-ratio:16/11}
+@media(min-width:800px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.g:nth-child(1),.g:nth-child(4){grid-column:span 1}.g:nth-child(1) img,.g:nth-child(4) img{aspect-ratio:1/1.2}}
+/* depoimentos */
+.nota{display:flex;align-items:baseline;gap:14px;margin-bottom:34px;flex-wrap:wrap}.nota b{font:400 84px/1 Spectral;color:#fff}
+.deps{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+blockquote{border-left:3px solid var(--lil);padding:6px 0 6px 20px}blockquote p{font:italic 400 21px/1.4 Spectral;margin-bottom:10px;color:#fff}blockquote footer{padding:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--lil)}
+@media(min-width:800px){.deps{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}}
+/* pedido */
+.pedido{background:#e9e0d0}
+[data-pedido]{max-width:640px;display:grid;gap:18px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+[data-pedido] legend{font:400 28px Spectral;margin-bottom:14px}
+[data-pedido] label:has(input[type=checkbox]){border:1.5px solid var(--chu);padding:12px 14px;display:flex;align-items:center;background:var(--cre);border-radius:3px}
+[data-pedido] label:has(:checked){background:var(--pet);color:#fff;border-color:var(--pet)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--vin);outline-offset:2px}
+[data-pedido] input[type=text]{border:1.5px solid var(--chu);padding:10px 14px;background:var(--cre);border-radius:3px;font-family:inherit}
+[data-msg]{background:var(--cre);padding:16px;border-left:3px solid var(--vin);font-style:italic}
+.btn[data-envia]{text-align:center}
+/* dúvidas */
+details{border-top:1px solid #36383b33;padding:6px 0}details:last-child{border-bottom:1px solid #36383b33}
+summary{font:400 23px Spectral}details p{padding:0 0 18px;max-width:40em}
+/* horário */
+.info{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor{width:100%;border-collapse:collapse}.hor td{padding:11px 0;border-bottom:1px solid #fff2}.hor td:last-child{text-align:right}
+@media(min-width:800px){.info{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+footer{background:var(--pet2);color:#fff9;font-size:14px;text-align:center;padding:36px var(--pad) 120px}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}.fix.on{transform:none}
+@media(min-width:900px){.fix{display:none}footer{padding-bottom:36px}}
+[data-pedido] fieldset label:has(input[type=checkbox]:checked){background:#7a1a2e!important;border-color:#7a1a2e!important;color:#fff!important}
+</style></head><body>
+<header class="topo">
+<div class="foto"><img src="img/buque.jpg" alt="Buquê de rosas da Ju Varela Flores" data-abre="0"></div>
+<div class="t"><div class="mono" data-abre="1"><b>V</b>Ju Varela Flores</div>
+<h1 data-abre="2">Flores com <em>cuidado</em> de ateliê.</h1>
+<p data-abre="3">Orquídeas, arranjos, caixas de rosas e buquês feitos um a um em Presidente Prudente. Escolha e peça direto no WhatsApp.</p>
+<div data-abre="4" data-cta-topo><a data-btn data-botao-topo class="btn" href="https://wa.me/5518997206801?text=Oi%2C%20Ju%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn l" href="#vitrine">Ver as flores</a></div>
+<div class="chips" data-abre="5"><span>5,0 no Google</span><span>97 avaliações</span><span>Vila Prudente</span></div></div>
+</header>
+<div class="frase"><p data-palavras>Cultive o bem que o resto vem.</p><small>Assim está escrito na placa do portão</small></div>
+<section id="vitrine"><div class="wrap"><span class="eb">A vitrine</span><h2>O que sai do ateliê</h2>
+<article class="item " data-entra="foto"><div class="pic"><img src="img/orquidea.jpg" alt="Orquídeas" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Orquídeas</h3><p>Phalaenopsis lilás em vaso claro, com laço no ramo. Presente que dura.</p><a data-btn class="ped" href="https://wa.me/5518997206801?text=Oi%2C%20Ju%21%20Vim%20pelo%20site%20e%20quero%20uma%20orqu%C3%ADdea.%20Quais%20as%20op%C3%A7%C3%B5es%20e%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item rev" data-entra="foto"><div class="pic"><img src="img/arranjo.jpg" alt="Arranjos na caixa" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Arranjos na caixa</h3><p>Rosas, lírios e folhagem montados em caixa verde, cada um diferente do outro.</p><a data-btn class="ped" href="https://wa.me/5518997206801?text=Oi%2C%20Ju%21%20Vim%20pelo%20site%20e%20quero%20um%20arranjo%20na%20caixa.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item " data-entra="foto"><div class="pic"><img src="img/caixa.jpg" alt="Caixa de rosas" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Caixa de rosas</h3><p>Rosas vermelhas em caixa de madeira clara, fechada com laço xadrez vinho e branco.</p><a data-btn class="ped" href="https://wa.me/5518997206801?text=Oi%2C%20Ju%21%20Vim%20pelo%20site%20e%20quero%20a%20caixa%20de%20rosas%20com%20la%C3%A7o%20xadrez.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item rev" data-entra="foto"><div class="pic"><img src="img/buque.jpg" alt="Buquês" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Buquês</h3><p>Rosas, samambaia e mosquitinho embrulhados em papel verde e cobre.</p><a data-btn class="ped" href="https://wa.me/5518997206801?text=Oi%2C%20Ju%21%20Vim%20pelo%20site%20e%20quero%20um%20buqu%C3%AA%20de%20rosas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="item " data-entra="foto"><div class="pic"><img src="img/flow-a.jpg" alt="Flores para a mesa" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Flores para a mesa</h3><p>Arranjo para pôr na sua mesa e mudar o clima da casa.</p><a data-btn class="ped" href="https://wa.me/5518997206801?text=Oi%2C%20Ju%21%20Vim%20pelo%20site%20e%20quero%20um%20arranjo%20para%20a%20minha%20mesa.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></section>
+<section class="dark"><div class="wrap"><span class="eb">O ateliê</span><h2>Uma mesa de madeira e muito cuidado.</h2>
+<div class="at"><div class="mesa" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Mesa de madeira do ateliê" loading="lazy"></div></div>
+<div><p style="margin-bottom:22px;font-size:19px">É um ateliê pequeno: bancada cinza-chumbo, mesa de madeira maciça, plantas por todo lado e a placa verde com o monograma da Ju no portão.</p><div class="pl"><img src="img/placa.jpg" alt="Placa Ju Varela Flores no portão" loading="lazy"><p>R. Jonas Píres de Campos, 34<br>Vila Prudente<br>Presidente Prudente - SP</p></div></div></div>
+<div class="passos"><div class="passo"><b>1</b><div><h3>Escolha</h3><p>Veja a vitrine e marque o que você quer.</p></div></div><div class="passo"><b>2</b><div><h3>Conte</h3><p>Diga a data, para quem é e o recado.</p></div></div><div class="passo"><b>3</b><div><h3>Combine</h3><p>A Ju responde no WhatsApp com valores e detalhes.</p></div></div></div>
+</div></section>
+<section><div class="wrap"><span class="eb">Galeria</span><h2>De pertinho</h2><div class="gal"><div class="g"><img src="img/flow-b.jpg" alt="Arranjo da Ju Varela Flores" loading="lazy"></div><div class="g"><img src="img/laco.jpg" alt="Arranjo da Ju Varela Flores" loading="lazy"></div><div class="g"><img src="img/buque-detalhe.jpg" alt="Arranjo da Ju Varela Flores" loading="lazy"></div><div class="g"><img src="img/flow-c.jpg" alt="Arranjo da Ju Varela Flores" loading="lazy"></div><div class="g"><img src="img/flow-d.jpg" alt="Arranjo da Ju Varela Flores" loading="lazy"></div><div class="g"><img src="img/arranjo-detalhe.jpg" alt="Arranjo da Ju Varela Flores" loading="lazy"></div></div></div></section>
+<section class="dark" style="background:var(--pet2)"><div class="wrap"><span class="eb">Quem já comprou</span><div class="nota"><b>5,0</b><span>97 avaliações no Google</span></div><div class="deps"><blockquote data-entra="sobe"><p>“Atendimento nota 10 e arranjos maravilhosos. Cada um mais perfeito que o outro! Sempre encontro o que preciso pra cada data especial”</p><footer>Bárbara R. · 5 estrelas no Google</footer></blockquote><blockquote data-entra="sobe"><p>“Atendimento perfeito ela vende emoção e sentimento em cada vasinho entregue super indico parabéns pelo trabalho maravilhoso”</p><footer>Fabiana B. · 5 estrelas no Google</footer></blockquote><blockquote data-entra="sobe"><p>“Que atendimento impecável! Amei a experiência e a qualidade das flores. Tudo é incrível, feito com muito carinho.”</p><footer>Nárria S. · 5 estrelas no Google</footer></blockquote><blockquote data-entra="sobe"><p>“Sou cliente desde o ano passado. A Ju além de ótimo atendimento me entrega flores de extrema qualidade. Super recomendo e sigo comprando para valorizar as minhas cestas.”</p><footer>Ivana M. · 5 estrelas no Google</footer></blockquote></div></div></section>
+<section class="pedido" id="pedido"><div class="wrap"><span class="eb">Monte o pedido</span><h2>Diga o que você quer</h2>
+<form data-pedido="5518997206801" data-oi="Oi, Ju! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="uma orquídea">Orquídea</label><label><input type="checkbox" value="um arranjo na caixa">Arranjo na caixa</label><label><input type="checkbox" value="uma caixa de rosas com laço">Caixa de rosas</label><label><input type="checkbox" value="um buquê">Buquê</label><label><input type="checkbox" value="um arranjo para a mesa">Arranjo de mesa</label></fieldset>
+<div><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando e para quem"></div>
+<p data-msg aria-live="polite">Oi, Ju! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5518997206801" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="wrap" style="max-width:760px"><span class="eb">Dúvidas</span><h2>Perguntas comuns</h2>
+<details><summary>Como faço meu pedido?</summary><p>Marque o que quer no formulário acima ou toque em Pedir em qualquer flor. A conversa abre no WhatsApp da Ju já com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a Ju passa na conversa, de acordo com o que você escolher. Pergunte no WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp para combinar entrega ou retirada.</p></details>
+<details><summary>Posso encomendar para uma data especial?</summary><p>Pode. Conte a data no detalhe do pedido e a Ju responde se consegue.</p></details>
+<details><summary>Dá para ir até o ateliê?</summary><p>O endereço está logo abaixo, na Vila Prudente. Confirme o horário antes de ir.</p></details>
+</div></section>
+<section class="dark"><div class="wrap info"><div><span class="eb">Horário</span><h2>Quando estamos</h2><table class="hor">
+<tr><td>Segunda a sexta</td><td>09:00 – 18:00</td></tr><tr><td>Sábado</td><td>09:00 – 13:00</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div>
+<div><span class="eb">Endereço</span><h2>Vila Prudente</h2><p style="font-size:19px;margin-bottom:22px">R. Jonas Píres de Campos, 34<br>Vila Prudente, Presidente Prudente - SP<br>(18) 99720-6801</p><a data-btn class="btn" href="https://wa.me/5518997206801?text=Oi%2C%20Ju%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></section>
+<footer>Ju Varela Flores · Presidente Prudente - SP</footer>
+<a data-btn class="btn fix" id="fix" href="https://wa.me/5518997206801?text=Oi%2C%20Ju%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener("scroll",()=>document.getElementById("fix").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
